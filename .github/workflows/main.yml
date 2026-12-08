@@ -32,8 +32,6 @@ jobs:
               missing=1
             fi
           done <<'EOF'
-          .gitignore|.gitignore
-          README.md|README.md
           amine.keystore|app/amine.keystore
           app-build.gradle.kts|app/build.gradle.kts
           proguard-rules.pro|app/proguard-rules.pro
